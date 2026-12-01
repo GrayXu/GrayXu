@@ -1,10 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-02",
-      "total_tokens": 240453288
-    },
-    {
       "date": "2026-10-03",
       "total_tokens": 57218697
     },
@@ -239,11 +235,15 @@
     {
       "date": "2026-11-30",
       "total_tokens": 1073928324
+    },
+    {
+      "date": "2026-12-01",
+      "total_tokens": 1516392279
     }
   ],
-  "end_date": "2026-11-30",
-  "generated_at": "2026-12-01T00:35:27.719472+08:00",
+  "end_date": "2026-12-01",
+  "generated_at": "2026-12-02T00:35:27.184262+08:00",
   "schema_version": 1,
-  "start_date": "2026-10-02",
+  "start_date": "2026-10-03",
   "timezone": "Asia/Shanghai"
 }
