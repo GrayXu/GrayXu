@@ -218,31 +218,31 @@
     },
     {
       "date": "2026-12-09",
-      "total_tokens": 1189714517
+      "total_tokens": 1445797147
     },
     {
       "date": "2026-12-10",
-      "total_tokens": 428873792
+      "total_tokens": 585720609
     },
     {
       "date": "2026-12-11",
-      "total_tokens": 419320410
+      "total_tokens": 464321693
     },
     {
       "date": "2026-12-12",
-      "total_tokens": 96447390
+      "total_tokens": 163930705
     },
     {
       "date": "2026-12-13",
-      "total_tokens": 258787827
+      "total_tokens": 505256277
     },
     {
       "date": "2026-12-14",
-      "total_tokens": 162149467
+      "total_tokens": 169628951
     }
   ],
   "end_date": "2026-12-14",
-  "generated_at": "2026-12-15T00:35:30.546034+08:00",
+  "generated_at": "2026-12-15T10:33:59.013476+08:00",
   "schema_version": 1,
   "start_date": "2026-10-16",
   "timezone": "Asia/Shanghai"
