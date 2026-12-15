@@ -238,11 +238,11 @@
     },
     {
       "date": "2026-12-15",
-      "total_tokens": 281556842
+      "total_tokens": 605643128
     }
   ],
   "end_date": "2026-12-15",
-  "generated_at": "2026-12-15T14:16:51.791325+08:00",
+  "generated_at": "2026-12-16T00:35:27.240543+08:00",
   "schema_version": 1,
   "start_date": "2026-10-17",
   "timezone": "Asia/Shanghai"
